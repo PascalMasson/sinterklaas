@@ -70,6 +70,16 @@ class Admin extends Page
             ->send();
     }
 
+    public function resetLootjes(): void
+    {
+        User::query()->update(['lot_id' => null]);
+
+        Notification::make()
+            ->title("Lootjes succesvol gereset")
+            ->success()
+            ->send();
+    }
+
     public function checkLootjes(){
         $lot_id_null_count = User::where("lot_id", null)->count();
         $duplicate_lot_id_count = User::whereNot("lot_id", null)

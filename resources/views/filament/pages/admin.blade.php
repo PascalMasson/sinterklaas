@@ -48,6 +48,7 @@
         </x-slot>
 
 {{--        <x-filament::button wire:click="draw()" wire:confirm="Weet je zeker dat je nieuwe lootjes wil trekken?">Lootjes trekken</x-filament::button>--}}
+        <x-filament::button wire:click="resetLootjes()" wire:confirm="Weet je zeker dat je alle gekozen lootjes wil resetten?">Lootjes resetten</x-filament::button>
         <x-filament::button wire:click="checkLootjes()">Lootjes checken</x-filament::button>
     </x-filament::section>
 </x-filament-panels::page>
